@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Studies - Creative Digital Agency</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h2>Creative<span>Agency</span></h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="case-studies.html" class="nav-link active">Case Studies</a></li>
+                    <li><a href="team.html" class="nav-link">Team</a></li>
+                    <li><a href="clients.html" class="nav-link">Clients</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="page-hero-content">
+                    <h1>Case Studies</h1>
+                    <p>Discover how we've helped businesses transform their digital presence and achieve remarkable results</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="case-filters">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                    <button class="filter-btn" data-filter="branding">Branding</button>
+                    <button class="filter-btn" data-filter="marketing">Digital Marketing</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="case-studies-grid">
+            <div class="container">
+                <div class="case-studies">
+                    <div class="case-study" data-category="web">
+                        <div class="case-image">
+                            <img src="https://picsum.photos/seed/ecommerce/600/400.jpg" alt="E-commerce Platform">
+                            <div class="case-overlay">
+                                <a href="#" class="case-view-btn" data-case="ecommerce">
+                                    <i class="fas fa-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="case-content">
+                            <div class="case-category">Web Development</div>
+                            <h3>E-commerce Platform Transformation</h3>
+                            <p>Complete redesign and development of a modern e-commerce platform for a leading retail brand.</p>
+                            <div class="case-stats">
+                                <div class="stat-item">
+                                    <h4>350%</h4>
+                                    <span>Conversion Increase</span>
+                                </div>
+                                <div class="stat-item">
+                                    <h4>45%</h4>
+                                    <span>Revenue Growth</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="case-study" data-category="mobile">
+                        <div class="case-image">
+                            <img src="https://picsum.photos/seed/banking/600/400.jpg" alt="Mobile Banking App">
+                            <div class="case-overlay">
+                                <a href="#" class="case-view-btn" data-case="banking">
+                                    <i class="fas fa-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="case-content">
+                            <div class="case-category">Mobile Development</div>
+                            <h3>Digital Banking Application</h3>
+                            <p>Feature-rich mobile banking app with advanced security and seamless user experience.</p>
+                            <div class="case-stats">
+                                <div class="stat-item">
+                                    <h4>500K+</h4>
+                                    <span>Downloads</span>
+                                </div>
+                                <div class="stat-item">
+                                    <h4>4.8★</h4>
+                                    <span>App Rating</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="case-study" data-category="branding">
+                        <div class="case-image">
+                            <img src="https://picsum.photos/seed/branding/600/400.jpg" alt="Brand Identity">
+                            <div class="case-overlay">
+                                <a href="#" class="case-view-btn" data-case="branding">
+                                    <i class="fas fa-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="case-content">
+                            <div class="case-category">Branding</div>
+                            <h3>Tech Startup Brand Identity</h3>
+                            <p>Complete brand transformation including logo, visual identity, and marketing collateral.</p>
+                            <div class="case-stats">
+                                <div class="stat-item">
+                                    <h4>80%</h4>
+                                    <span>Brand Recognition</span>
+                                </div>
+                                <div class="stat-item">
+                                    <h4>200%</h4>
+                                    <span>Social Growth</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="case-study" data-category="marketing">
+                        <div class="case-image">
+                            <img src="https://picsum.photos/seed/marketing/600/400.jpg" alt="Marketing Campaign">
+                            <div class="case-overlay">
+                                <a href="#" class="case-view-btn" data-case="marketing">
+                                    <i class="fas fa-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="case-content">
+                            <div class="case-category">Digital Marketing</div>
+                            <h3>Healthcare Marketing Campaign</h3>
+                            <p>Comprehensive digital marketing strategy for a leading healthcare provider.</p>
+                            <div class="case-stats">
+                                <div class="stat-item">
+                                    <h4>275%</h4>
+                                    <span>Lead Generation</span>
+                                </div>
+                                <div class="stat-item">
+                                    <h4>62%</h4>
+                                    <span>Cost Reduction</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="case-study" data-category="web">
+                        <div class="case-image">
+                            <img src="https://picsum.photos/seed/saas/600/400.jpg" alt="SaaS Platform">
+                            <div class="case-overlay">
+                                <a href="#" class="case-view-btn" data-case="saas">
+                                    <i class="fas fa-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="case-content">
+                            <div class="case-category">Web Development</div>
+                            <h3>SaaS Dashboard Redesign</h3>
+                            <p>Modern dashboard interface for B2B SaaS platform with improved user analytics.</p>
+                            <div class="case-stats">
+                                <div class="stat-item">
+                                    <h4>40%</h4>
+                                    <span>User Retention</span>
+                                </div>
+                                <div class="stat-item">
+                                    <h4>60%</h4>
+                                    <span>Support Tickets ↓</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="case-study" data-category="mobile">
+                        <div class="case-image">
+                            <img src="https://picsum.photos/seed/fitness/600/400.jpg" alt="Fitness App">
+                            <div class="case-overlay">
+                                <a href="#" class="case-view-btn" data-case="fitness">
+                                    <i class="fas fa-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="case-content">
+                            <div class="case-category">Mobile Development</div>
+                            <h3>Fitness & Wellness App</h3>
+                            <p>Comprehensive fitness tracking app with personalized workout plans and nutrition guidance.</p>
+                            <div class="case-stats">
+                                <div class="stat-item">
+                                    <h4>1M+</h4>
+                                    <span>Active Users</span>
+                                </div>
+                                <div class="stat-item">
+                                    <h4>85%</h4>
+                                    <span>User Engagement</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="process-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Success Process</h2>
+                    <p>How we deliver exceptional results for our clients</p>
+                </div>
+                <div class="process-steps">
+                    <div class="step">
+                        <div class="step-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>Research & Discovery</h3>
+                        <p>Deep dive into market analysis and user research to understand challenges and opportunities.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Strategy & Planning</h3>
+                        <p>Develop comprehensive strategy and detailed project roadmap with clear milestones.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Design & Development</h3>
+                        <p>Execute with precision using agile methodology and continuous client collaboration.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Analyze & Optimize</h3>
+                        <p>Monitor performance and continuously optimize for maximum impact and ROI.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="results-highlight">
+            <div class="container">
+                <div class="results-grid">
+                    <div class="result-card">
+                        <h3>Average ROI</h3>
+                        <div class="result-number">320%</div>
+                        <p>Return on investment across all client projects</p>
+                    </div>
+                    <div class="result-card">
+                        <h3>Client Satisfaction</h3>
+                        <div class="result-number">98%</div>
+                        <p>Clients who rate our service as excellent</p>
+                    </div>
+                    <div class="result-card">
+                        <h3>Projects Delivered</h3>
+                        <div class="result-number">150+</div>
+                        <p>Successful projects completed across industries</p>
+                    </div>
+                    <div class="result-card">
+                        <h3>Awards Won</h3>
+                        <div class="result-number">25+</div>
+                        <p>Industry recognitions and design awards</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Case Study Modal -->
+    <div id="caseModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CreativeAgency</h3>
+                    <p>Transforming ideas into digital experiences that inspire and engage.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Mobile Apps</a></li>
+                        <li><a href="#">UI/UX Design</a></li>
+                        <li><a href="#">Digital Marketing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get updates on our latest projects and insights.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CreativeAgency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
